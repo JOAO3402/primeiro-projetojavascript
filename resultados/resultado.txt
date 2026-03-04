@@ -1,0 +1,11 @@
+Palavras que se repetem 10 ou mais vezes: 
+1 - "eu" 
+2 - "a" 
+3 - "ti" 
+4 - "meu" 
+5 - "coração" 
+6 - "em" 
+7 - "mim" 
+8 - "teu" 
+9 - "abro" 
+10 - "o" 
